@@ -2,12 +2,14 @@ package com.example.Product.ui;
 
 import com.example.Product.dao.*;
 import com.example.Product.entity.Product;
+import com.example.Product.service.ProductService;
+import com.example.Product.service.ProductServiceImple;
+
 import java.util.Scanner;
 
 public class UserInterface {
-
     public static void main(String[] args) {
-        Productdao pd=new ProductdaoImple();
+        ProductService pd=new ProductServiceImple();
         Scanner sc=new Scanner(System.in);
         while(true)
         {
